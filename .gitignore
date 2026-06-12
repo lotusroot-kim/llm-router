@@ -1,0 +1,17 @@
+# envs
+.venv/
+__pycache__/
+*.pyc
+
+# large / transient artifacts
+*.audit.jsonl
+*.bak0
+*.log
+synthetic_B_snapshot.jsonl
+synthetic_B_full1000.jsonl
+
+# model checkpoints (kept on the GPU box, not in git)
+router_multihead*/
+router_*_lora/
+*.pt
+*.safetensors
